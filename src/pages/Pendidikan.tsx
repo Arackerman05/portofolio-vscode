@@ -5,9 +5,9 @@ const Pendidikan = () => {
   const educationData = [
     {
         name: "Institut Teknologi dan Bisnis Widya Gama Lumajang",
-        degree: "S1 Teknologi Informasi",
+        degree: "S1 Informatika",
         period: "2022 - Sekarang",
-        status: "Semester 5",
+        status: "Semester 7",
         isActive: true,
         details: "Fokus pada pengembangan aplikasi dan sistem informasi",
         color: "border-green-500"

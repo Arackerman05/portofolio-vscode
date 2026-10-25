@@ -1,0 +1,75 @@
+/* Gaya khusus halaman cetak (/cv dan /book). Ukuran kertas A4. */
+@page {
+    size: A4;
+    margin: 0;
+}
+
+.sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    background: #fff;
+    color: #111827;
+    box-shadow: 0 10px 40px rgba(15, 23, 42, 0.15);
+    overflow: hidden;
+    position: relative;
+}
+
+.sheet-dark {
+    background: #0b0d12;
+    color: #fff;
+}
+
+.sheet-fixed {
+    height: 297mm;
+}
+
+/* Lembar yang mengalir ke beberapa halaman (CV): margin atas/bawah tiap halaman cetak */
+.sheet-flow {
+    page: flow;
+    padding: 14mm 16mm;
+}
+
+@page flow {
+    margin: 12mm 0;
+}
+
+@media print {
+    html,
+    body {
+        background: #fff !important;
+    }
+
+    /* Cetak warna latar apa adanya (sampul gelap, chip, kartu) */
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    h2 {
+        break-after: avoid;
+    }
+
+    .sheet {
+        margin: 0;
+        box-shadow: none;
+        break-after: page;
+    }
+
+    .sheet:last-child {
+        break-after: auto;
+    }
+
+    .sheet-flow {
+        padding: 0 16mm;
+        min-height: auto;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .avoid-break {
+        break-inside: avoid;
+    }
+}

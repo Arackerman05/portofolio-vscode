@@ -24,7 +24,7 @@ const Home = () => {
         <div>
            <span className="text-vscode-keyword">name</span>: 
            <span className="text-vscode-string ml-2">
-             <Typewriter text='"Abdur Rouf"' delay={1500} speed={50} hideCursorOnComplete />
+             <Typewriter text='"Abd. Rouf"' delay={1500} speed={50} hideCursorOnComplete />
            </span>,
         </div>
         <div>

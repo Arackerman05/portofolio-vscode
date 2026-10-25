@@ -20,7 +20,7 @@ const Welcome = () => {
             className="mx-auto w-32 h-32 bg-no-repeat bg-contain bg-center drop-shadow-2xl" 
             style={{ backgroundImage: 'url(https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg)' }}
         ></div>
-        <h1 className="text-5xl font-bold mt-6 text-gray-100 tracking-tight">Abdur Rouf</h1>
+        <h1 className="text-5xl font-bold mt-6 text-gray-100 tracking-tight">Abd. Rouf</h1>
         
         {/* ANIMASI TYPEWRITER DISINI */}
         <div className="text-xl mt-3 text-gray-500 font-mono h-8">

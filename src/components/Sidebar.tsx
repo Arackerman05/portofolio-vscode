@@ -57,7 +57,7 @@ const Sidebar = ({ activeView, onChangeView, isExplorerOpen, onToggleExplorer }:
         <SidebarIcon icon={<VscExtensions size={24} />} label="Extensions" />
       </div>
       <div className="w-full flex flex-col mb-2">
-        <SidebarIcon icon={<VscAccount size={24} />} label="Abdur Rouf" />
+        <SidebarIcon icon={<VscAccount size={24} />} label="Abd. Rouf" />
         <SidebarIcon icon={<VscSettingsGear size={24} />} label="Settings" />
       </div>
     </div>

@@ -252,7 +252,7 @@ const Layout = () => {
         try {
             const excludedProjects = [
                 'pkm', 'pppl', 'presentasi', 'pitchdeck', 'portofolio', 
-                'portofolio-vscode', 'portfolio-vscode', 'slide-seagma', 
+                'portofolio-vscode', 'portfolio-vscode', 'portfolio', 'slide-seagma', 
                 'slideseagma', 'arackerman05', 'appjirlah', '-appjirlah', 'uts', 'tik', 'qrcode'
             ];
             const reposRes = await fetch('https://api.github.com/users/AbdurRouf05/repos?sort=updated&per_page=100');

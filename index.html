@@ -1,10 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-vscode</title>
+    <meta name="theme-color" content="#ECE9E2" />
+    <title>Abd. Rouf | Product Engineer & Solution Architect</title>
+    <meta name="description" content="Portofolio Abd. Rouf: Product Engineer & Solution Architect. Founder Kalibra OS (P2MW 2026), pengembang LSP-Smart, Seagma Presensi, dan EWS Semeru." />
+    <meta property="og:title" content="Abd. Rouf | Product Engineer & Solution Architect" />
+    <meta property="og:description" content="Merancang arsitektur dan membangun produk digital end-to-end, dari ide, sistem, hingga dipakai pengguna nyata." />
+    <meta property="og:image" content="/projects/kalibra/01.webp" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script>
+      // Tentukan mode sebelum render agar tidak ada kedipan warna latar
+      (function () {
+        var p = location.pathname.replace(/\/+$/, '') || '/';
+        var m = p === '/dev' ? 'dev' : p === '/cv' || p === '/book' ? 'print' : 'site';
+        var d = document.documentElement;
+        d.dataset.mode = m;
+        try {
+          if (m === 'site' && !sessionStorage.getItem('rouf-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            d.dataset.intro = '';
+            document.querySelector('meta[name="theme-color"]').content = '#121110';
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -75,7 +75,7 @@ export const GitDiff: React.FC<GitDiffProps> = ({ sha, message, repoName, date, 
       {/* Info bar */}
       <div className="bg-[#2d2d2d] px-4 py-1.5 border-b border-[#1e1e1e] flex justify-between text-gray-400 text-[10px] md:text-xs shrink-0">
         <div>Showing changes from commit: <strong className="text-white">{message}</strong></div>
-        <div className="text-gray-500">Author: Abdur Rouf | Date: {date}</div>
+        <div className="text-gray-500">Author: Abd. Rouf | Date: {date}</div>
       </div>
 
       {/* Side by side diff editor */}

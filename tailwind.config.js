@@ -19,10 +19,22 @@ export default {
           function: '#dcdcaa',    // Warna fungsi kuning
           number: '#b5cea8',      // Warna angka
           accent: '#007acc',      // Warna biru VS Code (status bar)
-        }
+        },
+        // Halaman utama: ikut tema terang/gelap (variabel di src/index.css)
+        canvas: 'var(--bg)',
+        fg: 'var(--fg)',
+        mute: 'color-mix(in srgb, var(--fg) 58%, transparent)',
+        line: 'color-mix(in srgb, var(--fg) 16%, transparent)',
+        faint: 'color-mix(in srgb, var(--fg) 6%, transparent)',
+        accent: '#FF5B1F',
+        ink: '#121110',
+        paper: '#ECE9E2',
       },
       fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['Consolas', 'Monaco', 'Courier New', 'monospace'],
+        code: ['"JetBrains Mono"', 'Consolas', 'monospace'],
+        grotesk: ['Archivo', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       }
     },
   },
